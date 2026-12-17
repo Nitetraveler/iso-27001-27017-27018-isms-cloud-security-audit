@@ -1,0 +1,10 @@
+PASS: Task 1 historical evidence at soa-v0.1
+PASS: Task 2 historical evidence at host-baseline-v1
+PASS: Task 3 historical evidence at host-hardened-v1
+PASS: Task 4 historical evidence at controls-as-code-v1
+AUTHORISED CHANGE: k8s/tenants/tenant-a.yaml; original at tenant-segregation-v1
+AUTHORISED CHANGE: k8s/tenants/tenant-b.yaml; original at tenant-segregation-v1
+PASS: Task 5 historical evidence at tenant-segregation-v1
+PASS: Task 6 historical evidence at preventive-gates-v1
+PASS: Task 7 historical evidence at pii-protection-v1
+PASS: 58 historical artifact checksums verified

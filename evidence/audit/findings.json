@@ -1,0 +1,70 @@
+{
+  "audit_id": "IA-2024-01",
+  "author": "Tariq Hussain",
+  "generated_utc": "2026-12-17T11:11:43.100080+00:00",
+  "metrics": {
+    "lynis_before": 59,
+    "lynis_after": 62,
+    "oscap": {
+      "pass": 227,
+      "fail": 121,
+      "notselected": 234,
+      "notapplicable": 41,
+      "unknown": 15,
+      "error": 1
+    },
+    "conftest_failures": 0,
+    "deployed_images": {
+      "unique_images": 1,
+      "high": 6,
+      "critical": 0
+    },
+    "kube_bench_fail": 9,
+    "postgresql_trust_rules": 0,
+    "self_signed_tls": true,
+    "ipv4_forwarding": "1"
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "grade": "MINOR",
+      "control": "A.8.24",
+      "statement": "API certificate is self-signed; no independently trusted chain."
+    },
+    {
+      "id": "F02",
+      "grade": "OBS",
+      "control": "CLD.12.4.5",
+      "statement": "kube-bench reports 9 FAIL; review benchmark calibration for k3s."
+    },
+    {
+      "id": "F03",
+      "grade": "OBS",
+      "control": "A.8.9",
+      "statement": "121 CIS rules remain failing; risk treatment and acceptance review required."
+    },
+    {
+      "id": "F04",
+      "grade": "OBS",
+      "control": "A.8.20",
+      "statement": "IPv4 forwarding retained for container networking; document risk acceptance."
+    },
+    {
+      "id": "F06-R",
+      "grade": "OBS",
+      "control": "A.8.8",
+      "statement": "6 HIGH findings remain."
+    },
+    {
+      "id": "F09",
+      "grade": "OBS",
+      "control": "A.8.9",
+      "statement": "OpenSCAP unknown=15, error=1; review coverage."
+    }
+  ],
+  "totals": {
+    "MAJOR": 0,
+    "MINOR": 1,
+    "OBS": 5
+  }
+}

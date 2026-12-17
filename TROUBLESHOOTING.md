@@ -136,3 +136,29 @@ Author: Tariq Hussain
 - No vulnerability findings were suppressed.
 - No image identity assertion was bypassed.
 - Status: Identity verification repaired.
+
+## K8S-004 - Post-rollout pod lifecycle inspection
+
+- Classification: Unexpected verification interruption.
+- Symptom: Scanner verified both replacement images,
+  then encountered an additional unready tenant-b pod.
+- Suspected cause: Old pod still terminating after rollout.
+  Exact previous pod lifecycle state was not captured.
+- Correction: Wait for exactly one active Ready pod per
+  tenant and exclude only pods explicitly marked for deletion.
+- Active unready workloads continue to fail verification.
+- Verification: Both replacement images independently
+  verified and tenant connectivity tests repeated.
+- Status: Resolved.
+
+## CAPA-F06 - CRITICAL tenant image vulnerabilities
+
+- Classification: Genuine MAJOR audit finding.
+- Original findings: 75 HIGH and 3 CRITICAL.
+- Correction: Deploy assessed immutable replacement.
+- Verification: Both tenant runtime identities verified.
+- Replacement findings: Zero CRITICAL.
+- Non-root execution and tenant isolation retested.
+- Residual HIGH findings remain subject to treatment.
+- Original vulnerability evidence preserved.
+- Status: Closed following verified correction.

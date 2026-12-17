@@ -35,14 +35,15 @@ spec:
           type: RuntimeDefault
       containers:
       - name: web
-        image: nginxinc/nginx-unprivileged:1.27-alpine
+        image: nginx/nginx-unprivileged@sha256:71d2ce6de87c7c4ead9f956db54d6002bf9eb4c60041ad49e4dc7c6fc659a2bc
         ports:
         - containerPort: 8080
         securityContext:
           allowPrivilegeEscalation: false
           readOnlyRootFilesystem: true
           capabilities:
-            drop: ["ALL"]
+            drop:
+            - ALL
         resources:
           requests:
             cpu: 50m

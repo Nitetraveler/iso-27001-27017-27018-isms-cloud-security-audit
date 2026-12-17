@@ -104,6 +104,28 @@ pods = json.loads(run(
 inventory = []
 scanned = {}
 
+# Ignore only pods explicitly marked for deletion.
+# Never ignore an unready active workload.
+pods = [
+    pod for pod in pods
+    if pod["metadata"]["namespace"] in ("tenant-a", "tenant-b")
+    and not pod["metadata"].get("deletionTimestamp")
+]
+
+for tenant in ("tenant-a", "tenant-b"):
+    active = [
+        pod for pod in pods
+        if pod["metadata"]["namespace"] == tenant
+    ]
+    assert len(active) == 1, (
+        f"{tenant}: expected exactly one active workload"
+    )
+    assert active[0]["status"]["phase"] == "Running"
+    assert any(
+        c["type"] == "Ready" and c["status"] == "True"
+        for c in active[0]["status"]["conditions"]
+    ), f"{tenant}: active workload not Ready"
+
 for pod in pods:
     tenant = pod["metadata"]["namespace"]
 

@@ -4,5 +4,6 @@ F02,OBS,Requires individual assessment,Review findings and applicability,Documen
 F03,OBS,Requires individual assessment,Review findings and applicability,Document treatment and residual risk,ISMS Lead,2027-01-16,open
 F04,OBS,Requires individual assessment,Review findings and applicability,Document treatment and residual risk,ISMS Lead,2027-01-16,open
 F05,MINOR,Default pg_hba configuration not reviewed,Replace trust authentication with SCRAM-SHA-256,Require authentication regression tests,DBA,2026-12-31,closed
-F06,MAJOR,Historical pinned workload image contains known CVEs,Deploy verified zero-CRITICAL replacement,Enforce immutable image vulnerability gate,Platform Security,2026-12-24,open
+F06,MAJOR,Historical pinned workload image contains known CVEs,Immutable replacement deployed to both tenants; runtime identity and zero CRITICAL findings verified,Require digest-specific scans and enforce CRITICAL vulnerability release gate,Platform Security,2026-12-24,closed
 F09,OBS,Requires individual assessment,Review findings and applicability,Document treatment and residual risk,ISMS Lead,2027-01-16,open
+F06-R,OBS,Residual HIGH vulnerability findings,6 HIGH findings remain,Review applicability and available fixes,Platform Security,2026-12-31,open

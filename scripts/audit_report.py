@@ -68,7 +68,7 @@ def cinc_failed_controls():
 
 
 def conftest_failures():
-    data = load(EV / "k8s/conftest-tenants.json")
+    data = load(EV / "k8s/conftest-remediated.json")
 
     assert data
 

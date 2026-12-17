@@ -1,0 +1,22 @@
+[
+  {
+    "tenant": "tenant-a",
+    "image": "sha256:6f9399fd297824bb6698ec779f01025647b20ef199e40f3f93ae4ef25313a6e6",
+    "digest": "docker.io/nginx/nginx-unprivileged@sha256:71d2ce6de87c7c4ead9f956db54d6002bf9eb4c60041ad49e4dc7c6fc659a2bc",
+    "runtime_image_id": "sha256:6f9399fd297824bb6698ec779f01025647b20ef199e40f3f93ae4ef25313a6e6",
+    "identity_verified": true,
+    "report": "evidence/k8s/trivy_deployed_71d2ce6de87c7c4ead9f956db54d6002bf9eb4c60041ad49e4dc7c6fc659a2bc.json",
+    "high": 6,
+    "critical": 0
+  },
+  {
+    "tenant": "tenant-b",
+    "image": "sha256:6f9399fd297824bb6698ec779f01025647b20ef199e40f3f93ae4ef25313a6e6",
+    "digest": "docker.io/nginx/nginx-unprivileged@sha256:71d2ce6de87c7c4ead9f956db54d6002bf9eb4c60041ad49e4dc7c6fc659a2bc",
+    "runtime_image_id": "sha256:6f9399fd297824bb6698ec779f01025647b20ef199e40f3f93ae4ef25313a6e6",
+    "identity_verified": true,
+    "report": "evidence/k8s/trivy_deployed_71d2ce6de87c7c4ead9f956db54d6002bf9eb4c60041ad49e4dc7c6fc659a2bc.json",
+    "high": 6,
+    "critical": 0
+  }
+]
