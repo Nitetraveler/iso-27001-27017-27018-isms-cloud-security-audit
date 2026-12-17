@@ -173,3 +173,23 @@ Author: Tariq Hussain
 - Verification: Public and full evidence checksums passed.
 - GPG signature independently verified using public key.
 - Status: Restored; no unresolved integrity failure.
+
+## CI-001 - Deliberate vulnerability release-gate test
+
+- Classification: Intentionally injected noncompliant fixture.
+- Current remediated tenant image passes the CRITICAL gate.
+- Legacy nginx:1.21 image is rejected by Trivy.
+- Legacy fixture never deployed to the live cluster.
+- Cinc, Conftest and required Checkov checks remain enforced.
+- Status: Expected positive and negative tests passed.
+
+## EXCEPTION-001 - Expiry-based risk acceptance
+
+- Classification: Deliberate policy exception regression tests.
+- RA-001 applies only to the memory-limit rule for tenant-a.
+- Future expiry and matching namespace label are required.
+- Expired, same-day, missing and mismatched acceptance denied.
+- Valid exception does not bypass unrelated image rules.
+- Seven regression tests passed.
+- No exception label applied to the live tenant namespaces.
+- Status: Verified in private test fixtures.

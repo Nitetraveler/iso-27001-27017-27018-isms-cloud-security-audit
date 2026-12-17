@@ -33,6 +33,7 @@ deny contains msg if {
 deny contains msg if {
     some c in containers
     not c.resources.limits.memory
+    not valid_memory_exception
 
     msg := sprintf(
         "%s/%s: memory limit required (CLD.9.5.1)",
@@ -79,4 +80,30 @@ deny contains msg if {
         "%s/%s: runAsNonRoot must be true (A.8.9)",
         [input.metadata.name, c.name],
     )
+}
+
+
+# ISO 27017: controlled, namespace-scoped memory exception.
+# Expiry is exclusive, at 00:00 UTC on the specified date.
+# Missing, expired or mismatched acceptance data fails closed.
+
+valid_memory_exception if {
+    input.kind == "Deployment"
+
+    namespace := input.metadata.namespace
+
+    labels := data.isms.namespaces[namespace]
+
+    labels["isms.nimbuspay/exception"] == "RA-001"
+
+    acceptance := data.isms.acceptances["RA-001"]
+
+    acceptance.namespace == namespace
+    acceptance.control == "memory-limit"
+
+    expiry := time.parse_rfc3339_ns(
+        sprintf("%sT00:00:00Z", [acceptance.expiry])
+    )
+
+    time.now_ns() < expiry
 }

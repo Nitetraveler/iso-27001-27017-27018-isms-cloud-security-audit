@@ -1,0 +1,62 @@
+{
+  "challenge": 2,
+  "author": "Tariq Hussain",
+  "tests": [
+    {
+      "test": "valid",
+      "exit_code": 0,
+      "failures": [],
+      "passed": true
+    },
+    {
+      "test": "expired",
+      "exit_code": 1,
+      "failures": [
+        "web/web: memory limit required (CLD.9.5.1)"
+      ],
+      "passed": true
+    },
+    {
+      "test": "expires-today",
+      "exit_code": 1,
+      "failures": [
+        "web/web: memory limit required (CLD.9.5.1)"
+      ],
+      "passed": true
+    },
+    {
+      "test": "missing-label",
+      "exit_code": 1,
+      "failures": [
+        "web/web: memory limit required (CLD.9.5.1)"
+      ],
+      "passed": true
+    },
+    {
+      "test": "wrong-namespace",
+      "exit_code": 1,
+      "failures": [
+        "web/web: memory limit required (CLD.9.5.1)"
+      ],
+      "passed": true
+    },
+    {
+      "test": "missing-acceptance",
+      "exit_code": 1,
+      "failures": [
+        "web/web: memory limit required (CLD.9.5.1)"
+      ],
+      "passed": true
+    },
+    {
+      "test": "valid-but-latest",
+      "exit_code": 1,
+      "failures": [
+        "web/web: ':latest' tag forbidden (A.8.8)"
+      ],
+      "passed": true
+    }
+  ],
+  "passed": 7,
+  "failed": 0
+}

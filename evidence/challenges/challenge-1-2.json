@@ -1,0 +1,14 @@
+{
+  "author": "Tariq Hussain",
+  "challenge_1": {
+    "current_repository_gate": "PASS",
+    "legacy_image_gate": "BLOCKED",
+    "passed": true
+  },
+  "challenge_2": {
+    "exception_tests_passed": 7,
+    "exception_tests_failed": 0,
+    "passed": true
+  },
+  "challenges_completed": 2
+}

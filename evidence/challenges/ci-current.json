@@ -1,0 +1,41 @@
+{
+  "author": "Tariq Hussain",
+  "generated_utc": "2026-12-17T11:17:45.951187+00:00",
+  "manifest_sha256": "fb627563bfde1f491e90668fbfd910a781cb98b021d53164205c89e122a8edf6",
+  "stages": {
+    "cinc": {
+      "exit_code": 0,
+      "passed": true
+    },
+    "conftest": {
+      "exit_code": 0,
+      "violations": 0,
+      "passed": true
+    },
+    "checkov": {
+      "exit_code": 0,
+      "gate_exit_code": 0,
+      "required_checks_evaluated": [
+        "CKV_K8S_16",
+        "CKV_K8S_20"
+      ],
+      "hard_failures": [],
+      "parsing_errors": 0,
+      "passed": true
+    },
+    "trivy": {
+      "exit_code": 0,
+      "images": [
+        {
+          "image": "nginx/nginx-unprivileged@sha256:71d2ce6de87c7c4ead9f956db54d6002bf9eb4c60041ad49e4dc7c6fc659a2bc",
+          "exit_code": 0,
+          "critical": 0,
+          "passed": true
+        }
+      ],
+      "passed": true
+    }
+  },
+  "exit_code": 0,
+  "passed": true
+}
