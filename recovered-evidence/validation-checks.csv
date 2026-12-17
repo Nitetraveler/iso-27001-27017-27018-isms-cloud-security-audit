@@ -1,0 +1,41 @@
+check,description,reported_result,provenance
+01,ISMS governance committed,PASS,transcribed terminal output; not rerun
+02,Baseline evidence,PASS,transcribed terminal output; not rerun
+03,Audit identity rules,PASS,transcribed terminal output; not rerun
+04,SSH root login disabled,PASS,transcribed terminal output; not rerun
+05,Lynis improvement,PASS,transcribed terminal output; not rerun
+06,Cinc controls passed,PASS,transcribed terminal output; not rerun
+07,Four tenant policies,PASS,transcribed terminal output; not rerun
+08,Kube-bench evidence,PASS,transcribed terminal output; not rerun
+09,Tenant manifests compliant,PASS,transcribed terminal output; not rerun
+10,Rogue manifest rejected,PASS,transcribed terminal output; not rerun
+11,Trivy evidence present,PASS,transcribed terminal output; not rerun
+12,Support base table denied,PASS,transcribed terminal output; not rerun
+13,Two retained records,PASS,transcribed terminal output; not rerun
+14,Encrypted backup verified,PASS,transcribed terminal output; not rerun
+15,TLS 1.1 disabled,PASS,transcribed terminal output; not rerun
+16,Private material excluded,PASS,transcribed terminal output; not rerun
+17,Internal audit report,PASS,transcribed terminal output; not rerun
+18,Zero MAJOR findings,PASS,transcribed terminal output; not rerun
+19,Trust authentication removed,PASS,transcribed terminal output; not rerun
+20,Signed evidence valid,PASS,transcribed terminal output; not rerun
+21,SoA v1.0 tag,PASS,transcribed terminal output; not rerun
+22,Historical integrity,PASS,transcribed terminal output; not rerun
+23,Historical validators passed,PASS,transcribed terminal output; not rerun
+24,Tamper detection verified,PASS,transcribed terminal output; not rerun
+25,SoA distribution,PASS,transcribed terminal output; not rerun
+26,CAPA closures,PASS,transcribed terminal output; not rerun
+27,Live image identities,PASS,transcribed terminal output; not rerun
+28,Zero tenant CRITICAL findings,PASS,transcribed terminal output; not rerun
+29,Non-root workloads,PASS,transcribed terminal output; not rerun
+30,Isolation retests,PASS,transcribed terminal output; not rerun
+31,Rogue namespace absent,PASS,transcribed terminal output; not rerun
+32,Positive CI gate,PASS,transcribed terminal output; not rerun
+33,Negative CI gate,PASS,transcribed terminal output; not rerun
+34,Exception regressions,PASS,transcribed terminal output; not rerun
+35,Erasure and idempotency,PASS,transcribed terminal output; not rerun
+36,Audit release enforcement,PASS,transcribed terminal output; not rerun
+37,Four challenges passed,PASS,transcribed terminal output; not rerun
+38,Provider services active,PASS,transcribed terminal output; not rerun
+39,No lost audit events,PASS,transcribed terminal output; not rerun
+40,Fresh release evidence matches manifests,PASS,transcribed terminal output; not rerun
