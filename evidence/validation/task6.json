@@ -1,0 +1,144 @@
+{
+  "task": 6,
+  "author": "Tariq Hussain",
+  "conftest": {
+    "tenant_failures": 0,
+    "rogue_failures": 5,
+    "rogue_messages": [
+      "rogue: namespace missing 'tenant' label (ISO 27017 CLD.9.5.1)",
+      "rogue/app: image must be pinned to a tag (A.8.8)",
+      "rogue/app: memory limit required (CLD.9.5.1)",
+      "rogue/app: privileged container forbidden (A.8.9)",
+      "rogue/app: runAsNonRoot must be true (A.8.9)"
+    ]
+  },
+  "checkov": {
+    "summary": {
+      "passed": 168,
+      "failed": 10,
+      "skipped": 0,
+      "parsing_errors": 0
+    },
+    "failed_check_ids": {
+      "CKV_K8S_40": 2,
+      "CKV_K8S_8": 2,
+      "CKV_K8S_9": 2,
+      "CKV_K8S_43": 2,
+      "CKV_K8S_15": 2
+    }
+  },
+  "trivy": {
+    "approved": {
+      "image": "nginxinc/nginx-unprivileged:1.27-alpine",
+      "high": 75,
+      "critical": 3,
+      "total": 78
+    },
+    "legacy": {
+      "image": "nginx:1.21",
+      "high": 314,
+      "critical": 31,
+      "total": 345
+    }
+  },
+  "checks": [
+    {
+      "check": "Compliant tenant manifests evaluated",
+      "passed": true
+    },
+    {
+      "check": "Compliant manifests contain zero violations",
+      "passed": true
+    },
+    {
+      "check": "Exactly five rogue policy violations",
+      "passed": true
+    },
+    {
+      "check": "No Conftest policy exceptions",
+      "passed": true
+    },
+    {
+      "check": "Rogue detection: Missing tenant label",
+      "passed": true
+    },
+    {
+      "check": "Rogue detection: Privileged container",
+      "passed": true
+    },
+    {
+      "check": "Rogue detection: Missing memory limit",
+      "passed": true
+    },
+    {
+      "check": "Rogue detection: Untagged image",
+      "passed": true
+    },
+    {
+      "check": "Rogue detection: Missing non-root setting",
+      "passed": true
+    },
+    {
+      "check": "Regression test: latest-image",
+      "passed": true
+    },
+    {
+      "check": "Regression test: untagged-registry-port",
+      "passed": true
+    },
+    {
+      "check": "Regression test: root-override",
+      "passed": true
+    },
+    {
+      "check": "Rogue policy returned exit code 1",
+      "passed": true
+    },
+    {
+      "check": "Deployment gate returned exit code 1",
+      "passed": true
+    },
+    {
+      "check": "Deployment gate explicit rejection",
+      "passed": true
+    },
+    {
+      "check": "Rogue namespace absent",
+      "passed": true
+    },
+    {
+      "check": "tenant-a approved deployment available",
+      "passed": true
+    },
+    {
+      "check": "tenant-b approved deployment available",
+      "passed": true
+    },
+    {
+      "check": "Checkov security checks evaluated",
+      "passed": true
+    },
+    {
+      "check": "Checkov reports no parsing errors",
+      "passed": true
+    },
+    {
+      "check": "Trivy approved image assessment exists",
+      "passed": true
+    },
+    {
+      "check": "Trivy approved severity filter correct",
+      "passed": true
+    },
+    {
+      "check": "Trivy legacy image assessment exists",
+      "passed": true
+    },
+    {
+      "check": "Trivy legacy severity filter correct",
+      "passed": true
+    }
+  ],
+  "passed": 24,
+  "failed": 0
+}

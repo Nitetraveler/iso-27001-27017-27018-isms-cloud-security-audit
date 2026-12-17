@@ -1,0 +1,33 @@
+PASS: Compliant tenant manifests evaluated
+PASS: Compliant manifests contain zero violations
+PASS: Exactly five rogue policy violations
+PASS: No Conftest policy exceptions
+PASS: Rogue detection: Missing tenant label
+PASS: Rogue detection: Privileged container
+PASS: Rogue detection: Missing memory limit
+PASS: Rogue detection: Untagged image
+PASS: Rogue detection: Missing non-root setting
+PASS: Regression test: latest-image
+PASS: Regression test: untagged-registry-port
+PASS: Regression test: root-override
+PASS: Rogue policy returned exit code 1
+PASS: Deployment gate returned exit code 1
+PASS: Deployment gate explicit rejection
+PASS: Rogue namespace absent
+PASS: tenant-a approved deployment available
+PASS: tenant-b approved deployment available
+PASS: Checkov security checks evaluated
+PASS: Checkov reports no parsing errors
+PASS: Trivy approved image assessment exists
+PASS: Trivy approved severity filter correct
+PASS: Trivy legacy image assessment exists
+PASS: Trivy legacy severity filter correct
+============================================================
+Conftest tenant violations: 0
+Conftest rogue violations: 5
+Checkov: {'passed': 168, 'failed': 10, 'skipped': 0, 'parsing_errors': 0}
+Trivy: {'approved': {'image': 'nginxinc/nginx-unprivileged:1.27-alpine', 'high': 75, 'critical': 3, 'total': 78}, 'legacy': {'image': 'nginx:1.21', 'high': 314, 'critical': 31, 'total': 345}}
+Passed: 24
+Failed: 0
+Total: 24
+============================================================

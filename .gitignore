@@ -23,3 +23,8 @@ evidence/host/cinc-host.json
 
 # Raw Kubernetes assessment
 evidence/k8s/kube-bench.txt
+
+# Raw Task 6 scanner reports
+evidence/k8s/conftest-*.json
+evidence/k8s/checkov-*.json
+evidence/k8s/trivy_*.json

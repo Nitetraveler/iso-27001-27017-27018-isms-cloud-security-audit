@@ -56,3 +56,16 @@ Author: Tariq Hussain
 - Temporary exceptions and probes were removed.
 - Status: Resolved; original tenant isolation restored.
 - Evidence: Private Task 5 raw connectivity reports.
+
+## POLICY-001 - Preventive deployment policy negative tests
+
+- Classification: Deliberately injected noncompliant fixtures.
+- Expected behaviour: Conftest rejects five rogue violations.
+- Observed result: Five violations detected.
+- Additional regression tests: latest image tag, untagged
+  registry-port image and container-level root override.
+- Corrective action: Deployment gate blocks unsafe changes.
+- Verification: Rogue namespace absent and both approved
+  tenant deployments available.
+- Status: Expected negative tests passed.
+- No intentionally insecure workload was deployed.
