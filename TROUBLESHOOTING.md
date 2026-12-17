@@ -90,3 +90,49 @@ Author: Tariq Hussain
 - Actual chain-of-trust assessment retained for internal audit.
 - TLS host port adapted from 8443 to loopback-only 9443.
 - Corrective actions and finding grades will be determined in Task 8.
+
+## K8S-002 - Container runtime inspection compatibility
+
+- Classification: Unexpected runtime CLI compatibility issue.
+- Symptom: k3s crictl inspecti returned exit code 3
+  with the message "No help topic for 'crictl'".
+- Impact: Initial internal audit interrupted before
+  immutable deployed-image identity verification.
+- Root cause: Original invocation was incompatible with
+  the available runtime CLI. Exact packaging cause
+  has not been established.
+- Corrective action: Detect available CRI interfaces
+  and specify the K3s containerd socket explicitly.
+- Verification: Both running image identities verified
+  against runtime metadata and Trivy assessment metadata.
+- Original inspection script retained privately.
+- Status: Resolved.
+
+## CAPA-F05 - PostgreSQL trust authentication
+
+- Classification: Genuine MINOR audit nonconformity.
+- Root cause: Default database authentication configuration.
+- Correction: Replace trust rules with SCRAM-SHA-256.
+- Verification: Passwordless TCP and socket access rejected.
+- Incorrect password rejected.
+- All three authorised roles authenticate successfully.
+- Support base-table access remains denied.
+- Both retained synthetic records preserved.
+- Status: Closed following verified corrective action.
+
+## K8S-003 - Replacement image identity comparison
+
+- Classification: Unexpected image identity assertion failure.
+- Symptom: Candidate assessment interrupted immediately
+  after successful Trivy JSON validation.
+- Suspected root cause: Comparing Docker image-store IDs
+  directly against scanner image configuration IDs.
+- Diagnostics: Docker and Trivy identifiers captured.
+- Correction: Resolve the registry index, linux/amd64
+  manifest and configuration digest relationship.
+- Verification: Scanner configuration digest must match
+  the registry platform manifest configuration digest.
+- Local image ID must belong to the verified digest chain.
+- No vulnerability findings were suppressed.
+- No image identity assertion was bypassed.
+- Status: Identity verification repaired.

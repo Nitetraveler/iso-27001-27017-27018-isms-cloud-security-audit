@@ -1,0 +1,14 @@
+{
+  "tag": "nginx/nginx-unprivileged:stable-alpine",
+  "registry_reference": "nginx/nginx-unprivileged@sha256:4d4a6da0f8f556d28219a23cf9560936a6c340575989adb5446e56847bf74829",
+  "index_digest": "sha256:4d4a6da0f8f556d28219a23cf9560936a6c340575989adb5446e56847bf74829",
+  "platform": "linux/amd64",
+  "platform_digest": "sha256:71d2ce6de87c7c4ead9f956db54d6002bf9eb4c60041ad49e4dc7c6fc659a2bc",
+  "platform_reference": "nginx/nginx-unprivileged@sha256:71d2ce6de87c7c4ead9f956db54d6002bf9eb4c60041ad49e4dc7c6fc659a2bc",
+  "configuration_digest": "sha256:6f9399fd297824bb6698ec779f01025647b20ef199e40f3f93ae4ef25313a6e6",
+  "docker_image_id": "sha256:4d4a6da0f8f556d28219a23cf9560936a6c340575989adb5446e56847bf74829",
+  "trivy_image_id": "sha256:6f9399fd297824bb6698ec779f01025647b20ef199e40f3f93ae4ef25313a6e6",
+  "identity_verified": true,
+  "high": 6,
+  "critical": 0
+}
