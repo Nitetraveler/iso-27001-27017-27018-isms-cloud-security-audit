@@ -1,0 +1,8 @@
+name: nimbuspay-host
+title: NimbusPay ISO 27001 Annex A host controls
+version: 1.0.0
+maintainer: Tariq Hussain
+license: Apache-2.0
+summary: Executable Annex A host compliance controls
+supports:
+  - platform-family: linux

@@ -1,0 +1,35 @@
+PASS: Five required controls
+PASS: Expected control identifiers
+PASS: Initial 12 tests passed
+PASS: a-8-15-auditd: correct Annex A reference
+PASS: a-8-15-auditd: expected tests all passed
+PASS: a-8-5-ssh: correct Annex A reference
+PASS: a-8-5-ssh: expected tests all passed
+PASS: a-8-5-pwquality: correct Annex A reference
+PASS: a-8-5-pwquality: expected tests all passed
+PASS: a-8-20-sysctl: correct Annex A reference
+PASS: a-8-20-sysctl: expected tests all passed
+PASS: a-8-8-autoupdate: correct Annex A reference
+PASS: a-8-8-autoupdate: expected tests all passed
+PASS: Final 12 compliance tests passed
+PASS: Negative test detected one failed assertion
+PASS: Negative test preserved two passing assertions
+PASS: Negative failure relates to MaxAuthTries
+PASS: Negative test returned nonzero exit status
+PASS: MaxAuthTries restored to 4
+PASS: SSH configuration syntax valid
+PASS: Original SSH file restored exactly
+PASS: Service ssh.service remains active
+PASS: Service ssh.socket remains active
+PASS: Service dcvserver remains active
+PASS: Service docker remains active
+PASS: Service containerd remains active
+PASS: Service auditd remains active
+==================================================
+Initial compliance: {'passed': 12}
+Intentional drift: {'passed': 2, 'failed': 1}
+Final compliance: {'passed': 12}
+Passed: 27
+Failed: 0
+Total:  27
+==================================================

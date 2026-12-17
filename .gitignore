@@ -17,3 +17,6 @@ evidence/host/oscap-*.xml
 evidence/host/oscap-*.html
 evidence/host/oscap-*.log
 evidence/host/lynis-*.log
+
+# Raw Cinc audit report
+evidence/host/cinc-host.json

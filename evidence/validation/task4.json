@@ -1,0 +1,173 @@
+{
+  "task": 4,
+  "author": "Tariq Hussain",
+  "controls": [
+    {
+      "control_id": "a-8-15-auditd",
+      "annex_a": "A.8.15",
+      "tests": 4,
+      "results": {
+        "passed": 4
+      }
+    },
+    {
+      "control_id": "a-8-5-ssh",
+      "annex_a": "A.8.5",
+      "tests": 3,
+      "results": {
+        "passed": 3
+      }
+    },
+    {
+      "control_id": "a-8-5-pwquality",
+      "annex_a": "A.8.5",
+      "tests": 1,
+      "results": {
+        "passed": 1
+      }
+    },
+    {
+      "control_id": "a-8-20-sysctl",
+      "annex_a": "A.8.20",
+      "tests": 2,
+      "results": {
+        "passed": 2
+      }
+    },
+    {
+      "control_id": "a-8-8-autoupdate",
+      "annex_a": "A.8.8",
+      "tests": 2,
+      "results": {
+        "passed": 2
+      }
+    }
+  ],
+  "initial_test_results": {
+    "passed": 12
+  },
+  "final_test_results": {
+    "passed": 12
+  },
+  "negative_test": {
+    "injected_setting": "MaxAuthTries 8",
+    "expected_setting": "MaxAuthTries <= 4",
+    "results": {
+      "passed": 2,
+      "failed": 1
+    },
+    "classification": "intentional configuration drift"
+  },
+  "checks": [
+    {
+      "check": "Five required controls",
+      "passed": true
+    },
+    {
+      "check": "Expected control identifiers",
+      "passed": true
+    },
+    {
+      "check": "Initial 12 tests passed",
+      "passed": true
+    },
+    {
+      "check": "a-8-15-auditd: correct Annex A reference",
+      "passed": true
+    },
+    {
+      "check": "a-8-15-auditd: expected tests all passed",
+      "passed": true
+    },
+    {
+      "check": "a-8-5-ssh: correct Annex A reference",
+      "passed": true
+    },
+    {
+      "check": "a-8-5-ssh: expected tests all passed",
+      "passed": true
+    },
+    {
+      "check": "a-8-5-pwquality: correct Annex A reference",
+      "passed": true
+    },
+    {
+      "check": "a-8-5-pwquality: expected tests all passed",
+      "passed": true
+    },
+    {
+      "check": "a-8-20-sysctl: correct Annex A reference",
+      "passed": true
+    },
+    {
+      "check": "a-8-20-sysctl: expected tests all passed",
+      "passed": true
+    },
+    {
+      "check": "a-8-8-autoupdate: correct Annex A reference",
+      "passed": true
+    },
+    {
+      "check": "a-8-8-autoupdate: expected tests all passed",
+      "passed": true
+    },
+    {
+      "check": "Final 12 compliance tests passed",
+      "passed": true
+    },
+    {
+      "check": "Negative test detected one failed assertion",
+      "passed": true
+    },
+    {
+      "check": "Negative test preserved two passing assertions",
+      "passed": true
+    },
+    {
+      "check": "Negative failure relates to MaxAuthTries",
+      "passed": true
+    },
+    {
+      "check": "Negative test returned nonzero exit status",
+      "passed": true
+    },
+    {
+      "check": "MaxAuthTries restored to 4",
+      "passed": true
+    },
+    {
+      "check": "SSH configuration syntax valid",
+      "passed": true
+    },
+    {
+      "check": "Original SSH file restored exactly",
+      "passed": true
+    },
+    {
+      "check": "Service ssh.service remains active",
+      "passed": true
+    },
+    {
+      "check": "Service ssh.socket remains active",
+      "passed": true
+    },
+    {
+      "check": "Service dcvserver remains active",
+      "passed": true
+    },
+    {
+      "check": "Service docker remains active",
+      "passed": true
+    },
+    {
+      "check": "Service containerd remains active",
+      "passed": true
+    },
+    {
+      "check": "Service auditd remains active",
+      "passed": true
+    }
+  ],
+  "passed": 27,
+  "failed": 0
+}

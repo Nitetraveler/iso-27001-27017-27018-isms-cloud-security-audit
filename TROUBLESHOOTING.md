@@ -26,3 +26,17 @@ Author: Tariq Hussain
 - Preserved: Checkov 3.2.74 and packaging 23.2.
 - Verification: pip check passed and Checkov version verified.
 - Status: Resolved.
+
+## DRIFT-001 - SSH configuration drift
+
+- Classification: Deliberately injected negative test.
+- Control: ISO 27001 A.8.5.
+- Injected condition: MaxAuthTries changed from 4 to 8.
+- Expected behaviour: Cinc Auditor detects noncompliance.
+- Observed result: One failed and two passed SSH assertions.
+- Safety: No SSH reload while insecure settings were present.
+- Corrective action: Restore original SSH configuration.
+- Verification: Configuration syntax validated, original
+  file restored exactly, and all 12 compliance tests passed.
+- Status: Resolved; secure configuration restored.
+- Evidence: Task 4 compliance and negative-test reports.
