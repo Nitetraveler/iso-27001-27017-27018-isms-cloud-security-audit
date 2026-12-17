@@ -10,3 +10,10 @@ __pycache__/
 *.pfx
 .env
 .env.*
+
+# Sensitive host scanner reports
+evidence/host/lynis-*.dat
+evidence/host/oscap-*.xml
+evidence/host/oscap-*.html
+evidence/host/oscap-*.log
+evidence/host/lynis-*.log

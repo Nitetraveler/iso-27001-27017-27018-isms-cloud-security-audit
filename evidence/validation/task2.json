@@ -1,0 +1,77 @@
+{
+  "task": 2,
+  "author": "Tariq Hussain",
+  "generated_utc": "2026-12-17T10:18:35.921275+00:00",
+  "platform": "Ubuntu 24.04 LTS",
+  "phase": "before_hardening",
+  "lynis": {
+    "hardening_index": 59,
+    "suggestions": 48,
+    "warnings": 1
+  },
+  "oscap": {
+    "mode": "offline",
+    "profiles": [
+      "xccdf_org.ssgproject.content_profile_cis_level1_server"
+    ],
+    "total_rules": 639,
+    "results": {
+      "error": 1,
+      "fail": 132,
+      "notapplicable": 41,
+      "notselected": 234,
+      "pass": 216,
+      "unknown": 15
+    },
+    "evaluated_pass_fail": 348,
+    "compliance_percent": 62.07
+  },
+  "checks": [
+    {
+      "check": "Lynis baseline report exists",
+      "passed": true
+    },
+    {
+      "check": "OpenSCAP XML report exists",
+      "passed": true
+    },
+    {
+      "check": "OpenSCAP HTML report exists",
+      "passed": true
+    },
+    {
+      "check": "Lynis hardening index present",
+      "passed": true
+    },
+    {
+      "check": "Lynis index within 0-100",
+      "passed": true
+    },
+    {
+      "check": "OpenSCAP XCCDF TestResult exists",
+      "passed": true
+    },
+    {
+      "check": "OpenSCAP rule results collected",
+      "passed": true
+    },
+    {
+      "check": "Every rule has a recorded result",
+      "passed": true
+    },
+    {
+      "check": "Applicable rules evaluated",
+      "passed": true
+    },
+    {
+      "check": "CIS Level 1 Server profile evaluated",
+      "passed": true
+    },
+    {
+      "check": "OpenSCAP HTML report contains HTML",
+      "passed": true
+    }
+  ],
+  "passed": 11,
+  "failed": 0
+}

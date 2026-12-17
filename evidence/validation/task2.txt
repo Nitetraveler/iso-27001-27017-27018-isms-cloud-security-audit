@@ -1,0 +1,25 @@
+PASS: Lynis baseline report exists
+PASS: OpenSCAP XML report exists
+PASS: OpenSCAP HTML report exists
+PASS: Lynis hardening index present
+PASS: Lynis index within 0-100
+PASS: OpenSCAP XCCDF TestResult exists
+PASS: OpenSCAP rule results collected
+PASS: Every rule has a recorded result
+PASS: Applicable rules evaluated
+PASS: CIS Level 1 Server profile evaluated
+PASS: OpenSCAP HTML report contains HTML
+==============================================
+Lynis hardening index: 59
+Lynis suggestions: 48
+Lynis warnings: 1
+OpenSCAP pass: 216
+OpenSCAP fail: 132
+OpenSCAP error: 1
+OpenSCAP not applicable: 41
+OpenSCAP evaluated pass rate: 62.07%
+----------------------------------------------
+Passed: 11
+Failed: 0
+Total:  11
+==============================================
