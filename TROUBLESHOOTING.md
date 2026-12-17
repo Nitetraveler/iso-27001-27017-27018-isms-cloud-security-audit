@@ -162,3 +162,14 @@ Author: Tariq Hussain
 - Residual HIGH findings remain subject to treatment.
 - Original vulnerability evidence preserved.
 - Status: Closed following verified correction.
+
+## INTEGRITY-001 - Deliberate evidence tampering
+
+- Classification: Intentionally injected negative test.
+- Modified artifact: evidence/audit/report.md.
+- Expected result: SHA-256 verification rejects modified report.
+- Observed result: Report checksum failed as intended.
+- Corrective action: Restore exact original artifact.
+- Verification: Public and full evidence checksums passed.
+- GPG signature independently verified using public key.
+- Status: Restored; no unresolved integrity failure.

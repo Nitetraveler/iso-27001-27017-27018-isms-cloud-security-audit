@@ -1,0 +1,15 @@
+Author: Tariq Hussain
+
+Public evidence manifest: SHA-256
+Digital signature: GPG detached signature
+
+Public-key-only signature verification: PASS
+
+Intentional evidence tampering: DETECTED
+Modified artifact: evidence/audit/report.md
+Original artifact restoration: PASS
+Public evidence checksum verification: PASS
+Full private evidence checksum verification: PASS
+
+Classification: Deliberately injected integrity test.
+No evidence tampering remains unresolved.

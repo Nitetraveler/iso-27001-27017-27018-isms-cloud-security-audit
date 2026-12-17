@@ -1,0 +1,32 @@
+{
+  "author": "Tariq Hussain",
+  "task": 8,
+  "previous_tasks_passed": 7,
+  "previous_validation_checks_passed": 231,
+  "previous_validation_checks_failed": 0,
+  "audit_totals": {
+    "MAJOR": 0,
+    "MINOR": 1,
+    "OBS": 5
+  },
+  "soa": {
+    "verified": 19,
+    "implemented": 1,
+    "n/a": 1
+  },
+  "closed_corrective_actions": [
+    "F05",
+    "F06"
+  ],
+  "deployed_image_findings": {
+    "unique_images": 1,
+    "high": 6,
+    "critical": 0
+  },
+  "postgresql_trust_rules": 0,
+  "cross_tenant_tests_blocked": 4,
+  "signature_verified": true,
+  "tampering_detected": true,
+  "integrity_restored": true,
+  "scope": "Technical laboratory acceptance only"
+}
