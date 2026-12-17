@@ -1,0 +1,56 @@
+PASS: PostgreSQL container healthy
+PASS: Database port not published
+PASS: Internal database network
+PASS: Four initial synthetic records
+PASS: Four encrypted records
+PASS: Support base-table access denied
+PASS: Support modification denied
+PASS: All four support records masked
+PASS: Correct encryption key decrypts record
+PASS: Wrong encryption key rejected
+PASS: Retention purge deleted two records
+PASS: Retention purge idempotent
+PASS: Two retained records remain
+PASS: No expired records remain
+PASS: Correct tenant records retained
+PASS: Support view shows two retained records
+PASS: Encrypted backup exists
+PASS: No SQL table marker in encrypted backup
+PASS: Backup decryption verified
+PASS: Actual database restore verified
+PASS: Temporary restore database removed
+PASS: TLS endpoint responds correctly
+PASS: TLS endpoint loopback only
+PASS: TLSv1.2 negotiated and verified
+PASS: TLSv1.3 negotiated and verified
+PASS: HSTS header present
+PASS: SSLv2 not offered
+PASS: SSLv3 not offered
+PASS: TLS1 not offered
+PASS: TLS1_1 not offered
+PASS: TLS1_2 offered
+PASS: TLS1_3 offered
+PASS: Certificate chain assessed
+PASS: secrets/pii.key: private permissions
+PASS: secrets/pii.key: ignored by Git
+PASS: secrets/postgres.pass: private permissions
+PASS: secrets/postgres.pass: ignored by Git
+PASS: secrets/app_writer.pass: private permissions
+PASS: secrets/app_writer.pass: ignored by Git
+PASS: secrets/support_ro.pass: private permissions
+PASS: secrets/support_ro.pass: ignored by Git
+PASS: secrets/tls/tls.key: private permissions
+PASS: secrets/tls/tls.key: ignored by Git
+PASS: No private keys or credentials tracked
+PASS: Provider service ssh.socket active
+PASS: Provider service dcvserver active
+PASS: Provider service docker active
+PASS: Provider service auditd active
+=======================================================
+PII: {'initial_records': 4, 'encrypted_records': 4, 'masked_records': 4, 'purged_records': 2, 'repeat_purge': 0, 'remaining_records': 2, 'expired_remaining': 0}
+Backup: {'encrypted': True, 'size_bytes': 2599, 'restored_records': 2}
+Audit findings: {'initial_pg_hba_trust': True, 'self_signed_tls': True}
+Passed: 48
+Failed: 0
+Total: 48
+=======================================================

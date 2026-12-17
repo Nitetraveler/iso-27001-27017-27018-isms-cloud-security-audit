@@ -28,3 +28,11 @@ evidence/k8s/kube-bench.txt
 evidence/k8s/conftest-*.json
 evidence/k8s/checkov-*.json
 evidence/k8s/trivy_*.json
+
+# Raw PII security evidence
+evidence/pii/*.gpg
+evidence/pii/testssl.json
+evidence/pii/*.sql
+pii/tls/*.crt
+*.pass
+*.pgpass

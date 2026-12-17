@@ -14,3 +14,5 @@ export OSCAP_PROFILE="xccdf_org.ssgproject.content_profile_cis_level1_server"
 export ISMS_TLS_PORT=9443
 
 export KUBECONFIG="$LAB/secrets/kubeconfig"
+
+export GNUPGHOME="$LAB/secrets/gnupg"

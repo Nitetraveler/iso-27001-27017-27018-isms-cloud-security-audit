@@ -69,3 +69,24 @@ Author: Tariq Hussain
   tenant deployments available.
 - Status: Expected negative tests passed.
 - No intentionally insecure workload was deployed.
+
+## PII-001 - PII disclosure and cryptographic negative tests
+
+- Classification: Deliberately injected negative tests.
+- Support role denied access to the underlying customer table.
+- Support role denied modification of customer records.
+- An intentionally incorrect encryption key was rejected.
+- Repeated retention purge returned zero deleted records.
+- Encrypted backup restored into a temporary database.
+- Temporary restore database removed after verification.
+- Status: Expected negative tests passed.
+
+## PII-002 - Laboratory authentication and certificate limitations
+
+- Classification: Genuine audit limitations, not injected errors.
+- Original lab uses local PostgreSQL trust authentication.
+- Actual authentication configuration captured for Task 8 review.
+- TLS endpoint uses a self-signed laboratory certificate.
+- Actual chain-of-trust assessment retained for internal audit.
+- TLS host port adapted from 8443 to loopback-only 9443.
+- Corrective actions and finding grades will be determined in Task 8.

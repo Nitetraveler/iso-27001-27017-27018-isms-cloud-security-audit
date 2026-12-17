@@ -1,0 +1,233 @@
+{
+  "task": 7,
+  "author": "Tariq Hussain",
+  "pii": {
+    "initial_records": 4,
+    "encrypted_records": 4,
+    "masked_records": 4,
+    "purged_records": 2,
+    "repeat_purge": 0,
+    "remaining_records": 2,
+    "expired_remaining": 0
+  },
+  "backup": {
+    "encrypted": true,
+    "size_bytes": 2599,
+    "restored_records": 2
+  },
+  "tls": {
+    "host_port": 9443,
+    "protocols": {
+      "SSLv2": "not offered",
+      "SSLv3": "not offered",
+      "TLS1": "not offered",
+      "TLS1_1": "not offered",
+      "TLS1_2": "offered",
+      "TLS1_3": "offered with final"
+    },
+    "chain_of_trust": [
+      "failed (self signed)."
+    ],
+    "self_signed_finding": true
+  },
+  "audit_findings": {
+    "initial_pg_hba_trust": true,
+    "self_signed_tls": true
+  },
+  "checks": [
+    {
+      "check": "PostgreSQL container healthy",
+      "passed": true
+    },
+    {
+      "check": "Database port not published",
+      "passed": true
+    },
+    {
+      "check": "Internal database network",
+      "passed": true
+    },
+    {
+      "check": "Four initial synthetic records",
+      "passed": true
+    },
+    {
+      "check": "Four encrypted records",
+      "passed": true
+    },
+    {
+      "check": "Support base-table access denied",
+      "passed": true
+    },
+    {
+      "check": "Support modification denied",
+      "passed": true
+    },
+    {
+      "check": "All four support records masked",
+      "passed": true
+    },
+    {
+      "check": "Correct encryption key decrypts record",
+      "passed": true
+    },
+    {
+      "check": "Wrong encryption key rejected",
+      "passed": true
+    },
+    {
+      "check": "Retention purge deleted two records",
+      "passed": true
+    },
+    {
+      "check": "Retention purge idempotent",
+      "passed": true
+    },
+    {
+      "check": "Two retained records remain",
+      "passed": true
+    },
+    {
+      "check": "No expired records remain",
+      "passed": true
+    },
+    {
+      "check": "Correct tenant records retained",
+      "passed": true
+    },
+    {
+      "check": "Support view shows two retained records",
+      "passed": true
+    },
+    {
+      "check": "Encrypted backup exists",
+      "passed": true
+    },
+    {
+      "check": "No SQL table marker in encrypted backup",
+      "passed": true
+    },
+    {
+      "check": "Backup decryption verified",
+      "passed": true
+    },
+    {
+      "check": "Actual database restore verified",
+      "passed": true
+    },
+    {
+      "check": "Temporary restore database removed",
+      "passed": true
+    },
+    {
+      "check": "TLS endpoint responds correctly",
+      "passed": true
+    },
+    {
+      "check": "TLS endpoint loopback only",
+      "passed": true
+    },
+    {
+      "check": "TLSv1.2 negotiated and verified",
+      "passed": true
+    },
+    {
+      "check": "TLSv1.3 negotiated and verified",
+      "passed": true
+    },
+    {
+      "check": "HSTS header present",
+      "passed": true
+    },
+    {
+      "check": "SSLv2 not offered",
+      "passed": true
+    },
+    {
+      "check": "SSLv3 not offered",
+      "passed": true
+    },
+    {
+      "check": "TLS1 not offered",
+      "passed": true
+    },
+    {
+      "check": "TLS1_1 not offered",
+      "passed": true
+    },
+    {
+      "check": "TLS1_2 offered",
+      "passed": true
+    },
+    {
+      "check": "TLS1_3 offered",
+      "passed": true
+    },
+    {
+      "check": "Certificate chain assessed",
+      "passed": true
+    },
+    {
+      "check": "secrets/pii.key: private permissions",
+      "passed": true
+    },
+    {
+      "check": "secrets/pii.key: ignored by Git",
+      "passed": true
+    },
+    {
+      "check": "secrets/postgres.pass: private permissions",
+      "passed": true
+    },
+    {
+      "check": "secrets/postgres.pass: ignored by Git",
+      "passed": true
+    },
+    {
+      "check": "secrets/app_writer.pass: private permissions",
+      "passed": true
+    },
+    {
+      "check": "secrets/app_writer.pass: ignored by Git",
+      "passed": true
+    },
+    {
+      "check": "secrets/support_ro.pass: private permissions",
+      "passed": true
+    },
+    {
+      "check": "secrets/support_ro.pass: ignored by Git",
+      "passed": true
+    },
+    {
+      "check": "secrets/tls/tls.key: private permissions",
+      "passed": true
+    },
+    {
+      "check": "secrets/tls/tls.key: ignored by Git",
+      "passed": true
+    },
+    {
+      "check": "No private keys or credentials tracked",
+      "passed": true
+    },
+    {
+      "check": "Provider service ssh.socket active",
+      "passed": true
+    },
+    {
+      "check": "Provider service dcvserver active",
+      "passed": true
+    },
+    {
+      "check": "Provider service docker active",
+      "passed": true
+    },
+    {
+      "check": "Provider service auditd active",
+      "passed": true
+    }
+  ],
+  "passed": 48,
+  "failed": 0
+}
