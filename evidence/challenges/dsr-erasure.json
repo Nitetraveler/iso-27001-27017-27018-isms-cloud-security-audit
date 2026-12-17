@@ -1,0 +1,15 @@
+{
+  "author": "Tariq Hussain",
+  "challenge": 3,
+  "baseline_records": 2,
+  "records_before_erasure": 3,
+  "first_erasure_deleted": 1,
+  "second_erasure_deleted": 0,
+  "remaining_records": 2,
+  "subject_remaining": 0,
+  "original_records_unchanged": true,
+  "dsr_log_entries": 2,
+  "plaintext_email_in_log": false,
+  "unauthorised_erasure_blocked": true,
+  "passed": true
+}

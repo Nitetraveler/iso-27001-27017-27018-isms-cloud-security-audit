@@ -193,3 +193,40 @@ Author: Tariq Hussain
 - Seven regression tests passed.
 - No exception label applied to the live tenant namespaces.
 - Status: Verified in private test fixtures.
+
+## DSR-001 - Data-subject erasure and idempotency
+
+- Classification: Deliberate synthetic-data lifecycle test.
+- A dedicated synthetic subject was inserted and erased.
+- First erasure deleted one record.
+- Repeated erasure deleted zero records.
+- Original customer records were compared and remained unchanged.
+- DSR log records the subject hash, timestamp and deletion count.
+- Unauthorised function invocation and log access were denied.
+- Hashes remain potentially identifying in real systems.
+- Logical database deletion is not physical secure erasure.
+- Production backup retention and erasure reconciliation
+  require additional documented procedures.
+- Status: Verified.
+
+## RELEASE-001 - Automated audit release enforcement
+
+- Classification: Deliberately injected negative release fixture.
+- Current repository produced a successful CI and audit result.
+- Legacy vulnerable image produced a failed CI gate.
+- Audit generated a MAJOR release finding and returned exit code 1.
+- Positive gate evidence for different manifests was rejected.
+- Negative reports were preserved separately from the live audit.
+- No vulnerable fixture was deployed.
+- Complete live release command passed.
+- Status: Verified.
+
+## Final recovery and publication incidents
+
+- EVIDENCE-001: Premature completion indication; required acceptance files were missing.
+- CLI-001: Unexpected trailing Bash closing parenthesis.
+- CLI-002: SQL history expansion error; corrected with NOT.
+- CI-002: Fingerprint mismatch; shared fingerprint implementation introduced.
+- PUB-001: Push attempted before remote configuration and final tag creation.
+- Original Git history and completed technical work preserved.
+- Final validator status: PENDING

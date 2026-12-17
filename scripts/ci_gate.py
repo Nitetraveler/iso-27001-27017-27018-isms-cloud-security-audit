@@ -3,6 +3,7 @@
 """Continuous compliance gate: Cinc, OPA, Checkov and Trivy."""
 
 import hashlib
+from manifest_fingerprint import manifest_record
 import json
 import os
 import shutil
@@ -58,9 +59,7 @@ images = set()
 for file in files:
     digest = hashlib.sha256(file.read_bytes()).hexdigest()
 
-    manifest_hash.update(
-        f"{file.relative_to(manifests)}:{digest}\n".encode()
-    )
+    manifest_hash.update(manifest_record(file, manifests))
 
     for doc in yaml.safe_load_all(file.read_text()):
         if not isinstance(doc, dict):

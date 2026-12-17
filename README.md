@@ -3,8 +3,8 @@
 **Author: Tariq Hussain**
 
 ![Main Tasks](https://img.shields.io/badge/Main_Tasks-8%2F8-brightgreen)
-![Challenges](https://img.shields.io/badge/Challenges-4%2F4-brightgreen)
-![Validation](https://img.shields.io/badge/Validation-40%2F40-brightgreen)
+![Challenges](https://img.shields.io/badge/Challenges-Partial-orange)
+![Validation](https://img.shields.io/badge/Validation-Pending-orange)
 ![Major Findings](https://img.shields.io/badge/Open_Major_Findings-0-brightgreen)
 ![Evidence](https://img.shields.io/badge/Evidence-GPG_Signed-blue)
 
@@ -33,8 +33,8 @@ multi-tenant payment platform, NimbusPay Cloud Ltd.
 | Metric | Result |
 |---|---:|
 | Main tasks | 8/8 |
-| Challenge extensions | 4/4 |
-| Final validation | 40/40 |
+| Challenge extensions | 3 verified; final gate evidence pending |
+| Final validation | Pending final validation |
 | Tenant CRITICAL findings before remediation | 3 |
 | Tenant CRITICAL findings after remediation | 0 |
 | Tenant HIGH findings before remediation | 75 |

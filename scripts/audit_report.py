@@ -2,6 +2,9 @@
 
 """NimbusPay internal audit - ISO 27001 Clause 9.2."""
 
+import argparse
+import hashlib
+from manifest_fingerprint import manifest_record
 import json
 import re
 import subprocess
@@ -164,7 +167,95 @@ def pg_hba_trust():
     return int(output.strip())
 
 
+
+def read_release_gate(summary_path, manifests):
+    gate = load(summary_path)
+
+    files = sorted(
+        list(manifests.rglob("*.yaml"))
+        + list(manifests.rglob("*.yml"))
+    )
+
+    assert files, "No release manifests"
+
+    fingerprint = hashlib.sha256()
+
+    for file in files:
+        digest = hashlib.sha256(file.read_bytes()).hexdigest()
+
+        fingerprint.update(manifest_record(file, manifests))
+
+    assert gate["manifest_sha256"] == fingerprint.hexdigest(), (
+        "Release gate evidence does not match manifest contents"
+    )
+
+    stages = gate["stages"]
+
+    assert set(stages) == {
+        "cinc", "conftest", "checkov", "trivy"
+    }
+
+    codes = {}
+    failed = []
+
+    for name, stage in stages.items():
+        assert type(stage["passed"]) is bool
+
+        code = stage.get(
+            "gate_exit_code", stage["exit_code"]
+        )
+
+        assert type(code) is int
+
+        codes[name] = code
+
+        if code != 0 or not stage["passed"]:
+            failed.append(name)
+
+    expected = 1 if failed else 0
+
+    assert gate["exit_code"] == expected
+    assert gate["passed"] == (expected == 0)
+
+    return {
+        "manifest_sha256": gate["manifest_sha256"],
+        "stage_exit_codes": codes,
+        "failed_stages": sorted(failed),
+        "ci_exit_code": gate["exit_code"],
+        "passed": not failed,
+    }
+
+
 def main():
+    parser = argparse.ArgumentParser()
+
+    parser.add_argument(
+        "--gate-summary",
+        type=Path,
+        default=EV / "challenges/ci-current.json",
+    )
+
+    parser.add_argument(
+        "--manifests",
+        type=Path,
+        default=ROOT / "k8s/tenants",
+    )
+
+    parser.add_argument(
+        "--output-dir",
+        type=Path,
+        default=EV / "audit",
+    )
+
+    args = parser.parse_args()
+
+    args.output_dir.mkdir(parents=True, exist_ok=True)
+
+    release = read_release_gate(
+        args.gate_summary,
+        args.manifests.resolve(),
+    )
+
     findings = []
 
     def add(fid, grade, control, statement):
@@ -256,6 +347,13 @@ def main():
             f"error={osc.get('error',0)}; review coverage.",
         )
 
+    if not release["passed"]:
+        add(
+            "F10", "MAJOR", "A.8.32",
+            "Release gate failed: "
+            + ", ".join(release["failed_stages"]),
+        )
+
     totals = {
         grade: sum(
             f["grade"] == grade for f in findings
@@ -282,6 +380,8 @@ def main():
         "totals": totals,
     }
 
+    report["release_gate"] = release
+
     lines = [
         "# Internal Audit Report IA-2024-01",
         "",
@@ -299,6 +399,11 @@ def main():
         f"- Conftest failures: {cf}",
         f"- kube-bench FAIL: {kb}",
         f"- PostgreSQL trust rules: {trust}",
+        "",
+        "## Continuous compliance release gate",
+        "",
+        f"- CI exit code: {release['ci_exit_code']}",
+        f"- Stage exit codes: {release['stage_exit_codes']}",
         "",
         "## Findings",
         "",
@@ -334,16 +439,23 @@ def main():
         "",
     ])
 
-    (EV / "audit/report.md").write_text(
+    (args.output_dir / "report.md").write_text(
         "\n".join(lines)
     )
 
-    (EV / "audit/findings.json").write_text(
+    (args.output_dir / "findings.json").write_text(
         json.dumps(report, indent=2) + "\n"
     )
 
     print("TOTALS", totals)
 
+    exit_code = 1 if totals["MAJOR"] else 0
+
+    print("AUDIT RELEASE EXIT CODE:", exit_code)
+
+    return exit_code
+
+
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())
