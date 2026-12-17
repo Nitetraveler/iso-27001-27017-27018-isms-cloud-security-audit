@@ -1,0 +1,23 @@
+PASS: All five governance documents exist
+PASS: Eight risks recorded
+PASS: Unique risk identifiers
+PASS: Risk scores correctly calculated
+PASS: Likelihood and impact within valid range
+PASS: Every risk has a treatment decision
+PASS: 21 Statement of Applicability entries
+PASS: Unique control identifiers
+PASS: 20 planned controls
+PASS: A.7.4 exclusion documented
+PASS: All applicable controls have evidence references
+PASS: All three standards represented
+PASS: Applicable controls reference valid risks
+PASS: All applicable controls have implementation plans
+PASS: Scope reflects actual Ubuntu platform
+PASS: Scope includes host, Kubernetes and PII datastore
+PASS: Shared responsibility matrix defines CSP and CSC
+PASS: Original SoA coverage limitation documented
+==============================================
+Passed: 18
+Failed: 0
+Total:  18
+==============================================

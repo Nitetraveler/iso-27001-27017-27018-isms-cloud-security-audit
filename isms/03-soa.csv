@@ -1,0 +1,22 @@
+control_id,standard,title,applicable,justification,implementation,status,evidence
+A.5.23,27001,Information security for use of cloud services,yes,R04 R05,Cloud responsibility matrix,planned,isms/04-shared-responsibility.md
+A.5.34,27001,Privacy and protection of PII,yes,R06 R07,PII datastore controls,planned,evidence/pii/
+A.8.5,27001,Secure authentication,yes,R01,SSH hardening + pwquality,planned,evidence/host/
+A.8.8,27001,Management of technical vulnerabilities,yes,R03,unattended-upgrades + Trivy,planned,evidence/host/ evidence/k8s/
+A.8.9,27001,Configuration management,yes,R01 R05,CIS baseline + policy-as-code,planned,evidence/host/
+A.8.10,27001,Information deletion,yes,R07,Retention purge function,planned,evidence/pii/
+A.8.11,27001,Data masking,yes,R06,Masked support view,planned,evidence/pii/
+A.8.13,27001,Information backup,yes,R08,GPG-encrypted pg_dump,planned,evidence/pii/
+A.8.15,27001,Logging,yes,R02,auditd rules,planned,evidence/host/
+A.8.20,27001,Networks security,yes,R01,Kernel network hardening,planned,evidence/host/
+A.8.22,27001,Segregation of networks,yes,R04,NetworkPolicy per tenant,planned,evidence/k8s/
+A.8.24,27001,Use of cryptography,yes,R06 R08,pgcrypto + TLS1.2+,planned,evidence/pii/
+A.8.25,27001,Secure development life cycle,yes,R05,Conftest/Checkov gates,planned,evidence/k8s/
+A.8.28,27001,Secure coding,yes,R05,IaC scanning,planned,evidence/k8s/
+A.7.4,27001,Physical security monitoring,no,Colocation provider responsibility,Supplier assurance,n/a,-
+CLD.6.3.1,27017,Shared roles and responsibilities,yes,R04,Responsibility matrix,planned,isms/04-shared-responsibility.md
+CLD.9.5.1,27017,Segregation in virtual computing environments,yes,R04,Namespaces + PSA + NetworkPolicy,planned,evidence/k8s/
+CLD.12.1.5,27017,Administrator's operational security,yes,R05,Documented kubectl procedures + policy gate,planned,evidence/k8s/
+CLD.12.4.5,27017,Monitoring of cloud services,yes,R02,kube-bench reports,planned,evidence/k8s/
+27018-A.11,27018,PII protection - information security controls (encryption/backup),yes,R06 R08,pgcrypto + encrypted backup,planned,evidence/pii/
+27018-A.6,27018,PII use - retention and disclosure limitation,yes,R07,Retention purge + masked view,planned,evidence/pii/

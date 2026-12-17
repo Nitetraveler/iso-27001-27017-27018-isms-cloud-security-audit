@@ -1,0 +1,9 @@
+risk_id,asset,threat,vulnerability,likelihood,impact,score,treatment,controls
+R01,prod-node-01,Unauthorised admin access,Weak SSH/auth configuration,3,4,12,Modify,A.8.5;A.8.9
+R02,prod-node-01,Undetected tampering,No security event logging,3,4,12,Modify,A.8.15;A.8.16
+R03,prod-node-01,Exploitation of known CVEs,Unpatched packages,4,4,16,Modify,A.8.8
+R04,k8s cluster,Cross-tenant access,Flat pod network,3,5,15,Modify,A.8.22;CLD.9.5.1
+R05,k8s workloads,Insecure deployments,No admission/IaC checks,3,4,12,Modify,A.8.25;A.8.28;A.8.9
+R06,piidb,PII disclosure,Plaintext PII at rest and in support views,3,5,15,Modify,A.8.24;A.8.11;A.5.34
+R07,piidb,Over-retention of PII,No deletion process,2,4,8,Modify,A.8.10;A.5.34
+R08,backups,Backup theft,Unencrypted dumps,2,5,10,Modify,A.8.13;A.8.24

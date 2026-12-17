@@ -1,0 +1,94 @@
+{
+  "task": 1,
+  "author": "Tariq Hussain",
+  "risks": 8,
+  "total_controls": 21,
+  "standards": {
+    "27001": 15,
+    "27017": 4,
+    "27018": 2
+  },
+  "control_status": {
+    "planned": 20,
+    "n/a": 1
+  },
+  "risk_to_soa_coverage_gaps": [
+    "A.8.16"
+  ],
+  "checks": [
+    {
+      "check": "All five governance documents exist",
+      "passed": true
+    },
+    {
+      "check": "Eight risks recorded",
+      "passed": true
+    },
+    {
+      "check": "Unique risk identifiers",
+      "passed": true
+    },
+    {
+      "check": "Risk scores correctly calculated",
+      "passed": true
+    },
+    {
+      "check": "Likelihood and impact within valid range",
+      "passed": true
+    },
+    {
+      "check": "Every risk has a treatment decision",
+      "passed": true
+    },
+    {
+      "check": "21 Statement of Applicability entries",
+      "passed": true
+    },
+    {
+      "check": "Unique control identifiers",
+      "passed": true
+    },
+    {
+      "check": "20 planned controls",
+      "passed": true
+    },
+    {
+      "check": "A.7.4 exclusion documented",
+      "passed": true
+    },
+    {
+      "check": "All applicable controls have evidence references",
+      "passed": true
+    },
+    {
+      "check": "All three standards represented",
+      "passed": true
+    },
+    {
+      "check": "Applicable controls reference valid risks",
+      "passed": true
+    },
+    {
+      "check": "All applicable controls have implementation plans",
+      "passed": true
+    },
+    {
+      "check": "Scope reflects actual Ubuntu platform",
+      "passed": true
+    },
+    {
+      "check": "Scope includes host, Kubernetes and PII datastore",
+      "passed": true
+    },
+    {
+      "check": "Shared responsibility matrix defines CSP and CSC",
+      "passed": true
+    },
+    {
+      "check": "Original SoA coverage limitation documented",
+      "passed": true
+    }
+  ],
+  "passed": 18,
+  "failed": 0
+}
