@@ -1,0 +1,61 @@
+PASS: Two cluster nodes
+PASS: Both nodes Ready
+PASS: Both tenant namespaces present
+PASS: tenant-a tenant label
+PASS: tenant-a baseline PSA
+PASS: tenant-a restricted PSA warning
+PASS: tenant-b tenant label
+PASS: tenant-b baseline PSA
+PASS: tenant-b restricted PSA warning
+PASS: tenant-a available deployment
+PASS: tenant-a non-root runtime
+PASS: tenant-a non-root security context
+PASS: tenant-a privilege escalation disabled
+PASS: tenant-a read-only root filesystem
+PASS: tenant-a all capabilities dropped
+PASS: tenant-a memory limit
+PASS: tenant-a service account token disabled
+PASS: tenant-a seccomp RuntimeDefault
+PASS: tenant-a exactly two original policies
+PASS: tenant-a default-deny ingress
+PASS: tenant-a same-namespace ingress only
+PASS: tenant-a internal ClusterIP service
+PASS: tenant-a initial positive HTTP test
+PASS: tenant-a final positive HTTP test
+PASS: tenant-b available deployment
+PASS: tenant-b non-root runtime
+PASS: tenant-b non-root security context
+PASS: tenant-b privilege escalation disabled
+PASS: tenant-b read-only root filesystem
+PASS: tenant-b all capabilities dropped
+PASS: tenant-b memory limit
+PASS: tenant-b service account token disabled
+PASS: tenant-b seccomp RuntimeDefault
+PASS: tenant-b exactly two original policies
+PASS: tenant-b default-deny ingress
+PASS: tenant-b same-namespace ingress only
+PASS: tenant-b internal ClusterIP service
+PASS: tenant-b initial positive HTTP test
+PASS: tenant-b final positive HTTP test
+PASS: Tenant workloads on different nodes
+PASS: a-to-b service: initial isolation
+PASS: a-to-b service: temporary exception
+PASS: a-to-b service: restored isolation
+PASS: a-to-b podip: initial isolation
+PASS: a-to-b podip: temporary exception
+PASS: a-to-b podip: restored isolation
+PASS: b-to-a service: initial isolation
+PASS: b-to-a service: temporary exception
+PASS: b-to-a service: restored isolation
+PASS: b-to-a podip: initial isolation
+PASS: b-to-a podip: temporary exception
+PASS: b-to-a podip: restored isolation
+PASS: Kube-bench summary captured
+PASS: Kube-bench assessed security controls
+PASS: All four policy enforcement sequences verified
+==================================================
+Kube-bench: {'pass': 3, 'fail': 9, 'warn': 35, 'info': 0}
+Passed: 55
+Failed: 0
+Total: 55
+==================================================

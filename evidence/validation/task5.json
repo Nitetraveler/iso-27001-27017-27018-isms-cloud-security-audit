@@ -1,0 +1,274 @@
+{
+  "task": 5,
+  "author": "Tariq Hussain",
+  "nodes": 2,
+  "tenants": 2,
+  "kube_bench": {
+    "pass": 3,
+    "fail": 9,
+    "warn": 35,
+    "info": 0
+  },
+  "cross_tenant_tests": [
+    {
+      "source": "tenant-a",
+      "destination": "tenant-b",
+      "target_type": "service",
+      "initially_blocked": true,
+      "exception_allowed": true,
+      "blocked": true,
+      "policy_enforcement_verified": true
+    },
+    {
+      "source": "tenant-a",
+      "destination": "tenant-b",
+      "target_type": "podip",
+      "initially_blocked": true,
+      "exception_allowed": true,
+      "blocked": true,
+      "policy_enforcement_verified": true
+    },
+    {
+      "source": "tenant-b",
+      "destination": "tenant-a",
+      "target_type": "service",
+      "initially_blocked": true,
+      "exception_allowed": true,
+      "blocked": true,
+      "policy_enforcement_verified": true
+    },
+    {
+      "source": "tenant-b",
+      "destination": "tenant-a",
+      "target_type": "podip",
+      "initially_blocked": true,
+      "exception_allowed": true,
+      "blocked": true,
+      "policy_enforcement_verified": true
+    }
+  ],
+  "checks": [
+    {
+      "check": "Two cluster nodes",
+      "passed": true
+    },
+    {
+      "check": "Both nodes Ready",
+      "passed": true
+    },
+    {
+      "check": "Both tenant namespaces present",
+      "passed": true
+    },
+    {
+      "check": "tenant-a tenant label",
+      "passed": true
+    },
+    {
+      "check": "tenant-a baseline PSA",
+      "passed": true
+    },
+    {
+      "check": "tenant-a restricted PSA warning",
+      "passed": true
+    },
+    {
+      "check": "tenant-b tenant label",
+      "passed": true
+    },
+    {
+      "check": "tenant-b baseline PSA",
+      "passed": true
+    },
+    {
+      "check": "tenant-b restricted PSA warning",
+      "passed": true
+    },
+    {
+      "check": "tenant-a available deployment",
+      "passed": true
+    },
+    {
+      "check": "tenant-a non-root runtime",
+      "passed": true
+    },
+    {
+      "check": "tenant-a non-root security context",
+      "passed": true
+    },
+    {
+      "check": "tenant-a privilege escalation disabled",
+      "passed": true
+    },
+    {
+      "check": "tenant-a read-only root filesystem",
+      "passed": true
+    },
+    {
+      "check": "tenant-a all capabilities dropped",
+      "passed": true
+    },
+    {
+      "check": "tenant-a memory limit",
+      "passed": true
+    },
+    {
+      "check": "tenant-a service account token disabled",
+      "passed": true
+    },
+    {
+      "check": "tenant-a seccomp RuntimeDefault",
+      "passed": true
+    },
+    {
+      "check": "tenant-a exactly two original policies",
+      "passed": true
+    },
+    {
+      "check": "tenant-a default-deny ingress",
+      "passed": true
+    },
+    {
+      "check": "tenant-a same-namespace ingress only",
+      "passed": true
+    },
+    {
+      "check": "tenant-a internal ClusterIP service",
+      "passed": true
+    },
+    {
+      "check": "tenant-a initial positive HTTP test",
+      "passed": true
+    },
+    {
+      "check": "tenant-a final positive HTTP test",
+      "passed": true
+    },
+    {
+      "check": "tenant-b available deployment",
+      "passed": true
+    },
+    {
+      "check": "tenant-b non-root runtime",
+      "passed": true
+    },
+    {
+      "check": "tenant-b non-root security context",
+      "passed": true
+    },
+    {
+      "check": "tenant-b privilege escalation disabled",
+      "passed": true
+    },
+    {
+      "check": "tenant-b read-only root filesystem",
+      "passed": true
+    },
+    {
+      "check": "tenant-b all capabilities dropped",
+      "passed": true
+    },
+    {
+      "check": "tenant-b memory limit",
+      "passed": true
+    },
+    {
+      "check": "tenant-b service account token disabled",
+      "passed": true
+    },
+    {
+      "check": "tenant-b seccomp RuntimeDefault",
+      "passed": true
+    },
+    {
+      "check": "tenant-b exactly two original policies",
+      "passed": true
+    },
+    {
+      "check": "tenant-b default-deny ingress",
+      "passed": true
+    },
+    {
+      "check": "tenant-b same-namespace ingress only",
+      "passed": true
+    },
+    {
+      "check": "tenant-b internal ClusterIP service",
+      "passed": true
+    },
+    {
+      "check": "tenant-b initial positive HTTP test",
+      "passed": true
+    },
+    {
+      "check": "tenant-b final positive HTTP test",
+      "passed": true
+    },
+    {
+      "check": "Tenant workloads on different nodes",
+      "passed": true
+    },
+    {
+      "check": "a-to-b service: initial isolation",
+      "passed": true
+    },
+    {
+      "check": "a-to-b service: temporary exception",
+      "passed": true
+    },
+    {
+      "check": "a-to-b service: restored isolation",
+      "passed": true
+    },
+    {
+      "check": "a-to-b podip: initial isolation",
+      "passed": true
+    },
+    {
+      "check": "a-to-b podip: temporary exception",
+      "passed": true
+    },
+    {
+      "check": "a-to-b podip: restored isolation",
+      "passed": true
+    },
+    {
+      "check": "b-to-a service: initial isolation",
+      "passed": true
+    },
+    {
+      "check": "b-to-a service: temporary exception",
+      "passed": true
+    },
+    {
+      "check": "b-to-a service: restored isolation",
+      "passed": true
+    },
+    {
+      "check": "b-to-a podip: initial isolation",
+      "passed": true
+    },
+    {
+      "check": "b-to-a podip: temporary exception",
+      "passed": true
+    },
+    {
+      "check": "b-to-a podip: restored isolation",
+      "passed": true
+    },
+    {
+      "check": "Kube-bench summary captured",
+      "passed": true
+    },
+    {
+      "check": "Kube-bench assessed security controls",
+      "passed": true
+    },
+    {
+      "check": "All four policy enforcement sequences verified",
+      "passed": true
+    }
+  ],
+  "passed": 55,
+  "failed": 0
+}

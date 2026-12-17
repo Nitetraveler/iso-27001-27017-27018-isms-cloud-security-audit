@@ -40,3 +40,19 @@ Author: Tariq Hussain
   file restored exactly, and all 12 compliance tests passed.
 - Status: Resolved; secure configuration restored.
 - Evidence: Task 4 compliance and negative-test reports.
+
+## K8S-001 - Cross-tenant negative test interpretation
+
+- Classification: Unexpected test assertion mismatch.
+- Symptom: Cross-tenant wget returned Connection refused.
+- Original assertion: Required a connection timeout.
+- Root cause: Timeout-only acceptance logic was too narrow.
+- Initial network rejection alone was insufficient evidence.
+- Corrective action: Introduce a temporary probe-specific
+  NetworkPolicy exception and repeat connectivity tests.
+- Verification: Four blocked-allowed-blocked sequences
+  demonstrated policy-dependent connectivity.
+- Safety: Original policies remained installed throughout.
+- Temporary exceptions and probes were removed.
+- Status: Resolved; original tenant isolation restored.
+- Evidence: Private Task 5 raw connectivity reports.

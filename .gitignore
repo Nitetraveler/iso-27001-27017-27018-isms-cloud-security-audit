@@ -20,3 +20,6 @@ evidence/host/lynis-*.log
 
 # Raw Cinc audit report
 evidence/host/cinc-host.json
+
+# Raw Kubernetes assessment
+evidence/k8s/kube-bench.txt

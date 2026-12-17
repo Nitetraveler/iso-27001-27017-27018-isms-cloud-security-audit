@@ -1,0 +1,24 @@
+# ISO 27017 Tenant Segregation Evidence
+
+Author: Tariq Hussain
+Controls: CLD.9.5.1, A.8.22
+
+Ready nodes: 2
+Tenants: 2
+
+| Source | Destination | Target | Initial | Exception | Restored |
+|---|---|---|---|---|---|
+| tenant-a | tenant-b | service | BLOCKED | ALLOWED | BLOCKED |
+| tenant-a | tenant-b | podip | BLOCKED | ALLOWED | BLOCKED |
+| tenant-b | tenant-a | service | BLOCKED | ALLOWED | BLOCKED |
+| tenant-b | tenant-a | podip | BLOCKED | ALLOWED | BLOCKED |
+
+Same-tenant connectivity verified before and after testing.
+Temporary probe-specific exceptions removed.
+Cross-tenant wget: blocked (PASS).
+
+Connection refusals and timeouts were evaluated using
+controlled policy exceptions, not accepted in isolation.
+
+Passed checks: 55
+Failed checks: 0
