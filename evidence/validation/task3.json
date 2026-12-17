@@ -1,0 +1,244 @@
+{
+  "task": 3,
+  "author": "Tariq Hussain",
+  "before": {
+    "lynis": 59,
+    "suggestions": 48,
+    "warnings": 1,
+    "oscap_pass": 216,
+    "oscap_fail": 132,
+    "oscap_error": 1,
+    "oscap_unknown": 15,
+    "oscap_total": 639,
+    "oscap_rate": 62.07,
+    "results": {
+      "pass": 216,
+      "fail": 132,
+      "notselected": 234,
+      "notapplicable": 41,
+      "unknown": 15,
+      "error": 1
+    }
+  },
+  "after": {
+    "lynis": 62,
+    "suggestions": 44,
+    "warnings": 1,
+    "oscap_pass": 227,
+    "oscap_fail": 121,
+    "oscap_error": 1,
+    "oscap_unknown": 15,
+    "oscap_total": 639,
+    "oscap_rate": 65.23,
+    "results": {
+      "pass": 227,
+      "fail": 121,
+      "notselected": 234,
+      "notapplicable": 41,
+      "unknown": 15,
+      "error": 1
+    }
+  },
+  "improvement": {
+    "lynis_points": 3,
+    "oscap_additional_passes": 11,
+    "oscap_failures_reduced": 11,
+    "oscap_percentage_points": 3.16
+  },
+  "checks": [
+    {
+      "check": "SSH permitrootlogin = no",
+      "passed": true
+    },
+    {
+      "check": "SSH maxauthtries = 4",
+      "passed": true
+    },
+    {
+      "check": "SSH x11forwarding = no",
+      "passed": true
+    },
+    {
+      "check": "SSH permitemptypasswords = no",
+      "passed": true
+    },
+    {
+      "check": "SSH passwordauthentication = no",
+      "passed": true
+    },
+    {
+      "check": "SSH pubkeyauthentication = yes",
+      "passed": true
+    },
+    {
+      "check": "SSH logingracetime = 60",
+      "passed": true
+    },
+    {
+      "check": "SSH clientaliveinterval = 300",
+      "passed": true
+    },
+    {
+      "check": "SSH clientalivecountmax = 3",
+      "passed": true
+    },
+    {
+      "check": "Password minimum length 14",
+      "passed": true
+    },
+    {
+      "check": "Password minimum classes 3",
+      "passed": true
+    },
+    {
+      "check": "Password maximum age 365 days",
+      "passed": true
+    },
+    {
+      "check": "Password minimum age 1 day",
+      "passed": true
+    },
+    {
+      "check": "PAM password quality integration",
+      "passed": true
+    },
+    {
+      "check": "net.ipv4.conf.all.accept_redirects = 0",
+      "passed": true
+    },
+    {
+      "check": "net.ipv4.conf.default.accept_redirects = 0",
+      "passed": true
+    },
+    {
+      "check": "net.ipv4.conf.all.send_redirects = 0",
+      "passed": true
+    },
+    {
+      "check": "net.ipv4.conf.all.log_martians = 1",
+      "passed": true
+    },
+    {
+      "check": "net.ipv4.icmp_ignore_bogus_error_responses = 1",
+      "passed": true
+    },
+    {
+      "check": "net.ipv4.tcp_syncookies = 1",
+      "passed": true
+    },
+    {
+      "check": "kernel.dmesg_restrict = 1",
+      "passed": true
+    },
+    {
+      "check": "net.ipv4.ip_forward = 1",
+      "passed": true
+    },
+    {
+      "check": "Audit watch /etc/passwd",
+      "passed": true
+    },
+    {
+      "check": "Audit watch /etc/shadow",
+      "passed": true
+    },
+    {
+      "check": "Audit watch /etc/group",
+      "passed": true
+    },
+    {
+      "check": "Audit watch /etc/gshadow",
+      "passed": true
+    },
+    {
+      "check": "Audit watch /etc/sudoers",
+      "passed": true
+    },
+    {
+      "check": "Audit watch /etc/sudoers.d",
+      "passed": true
+    },
+    {
+      "check": "Audit watch /etc/ssh/sshd_config",
+      "passed": true
+    },
+    {
+      "check": "Audit watch /etc/ssh/sshd_config.d",
+      "passed": true
+    },
+    {
+      "check": "Audit watch /etc/localtime",
+      "passed": true
+    },
+    {
+      "check": "Time-change syscall audit rule",
+      "passed": true
+    },
+    {
+      "check": "Audit subsystem has zero lost events",
+      "passed": true
+    },
+    {
+      "check": "Auditd service active",
+      "passed": true
+    },
+    {
+      "check": "Automatic security update service enabled",
+      "passed": true
+    },
+    {
+      "check": "Automatic package list updates enabled",
+      "passed": true
+    },
+    {
+      "check": "Unattended security updates enabled",
+      "passed": true
+    },
+    {
+      "check": "Temporary test account removed",
+      "passed": true
+    },
+    {
+      "check": "Genuine audit event evidence recorded",
+      "passed": true
+    },
+    {
+      "check": "Lynis hardening index improved",
+      "passed": true
+    },
+    {
+      "check": "OpenSCAP passing rules increased",
+      "passed": true
+    },
+    {
+      "check": "OpenSCAP failing rules decreased",
+      "passed": true
+    },
+    {
+      "check": "OpenSCAP evaluated pass rate improved",
+      "passed": true
+    },
+    {
+      "check": "Same total OpenSCAP rule count",
+      "passed": true
+    },
+    {
+      "check": "Provider service ssh.socket active",
+      "passed": true
+    },
+    {
+      "check": "Provider service dcvserver active",
+      "passed": true
+    },
+    {
+      "check": "Provider service docker active",
+      "passed": true
+    },
+    {
+      "check": "Provider service containerd active",
+      "passed": true
+    }
+  ],
+  "passed": 48,
+  "failed": 0
+}

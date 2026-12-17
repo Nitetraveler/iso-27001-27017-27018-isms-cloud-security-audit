@@ -1,0 +1,11 @@
+## ISO 27001 A.8.15 - NimbusPay ISMS audit rules
+-w /etc/passwd -p wa -k identity
+-w /etc/shadow -p wa -k identity
+-w /etc/group -p wa -k identity
+-w /etc/gshadow -p wa -k identity
+-w /etc/sudoers -p wa -k privileged
+-w /etc/sudoers.d/ -p wa -k privileged
+-w /etc/ssh/sshd_config -p wa -k sshd_cfg
+-w /etc/ssh/sshd_config.d/ -p wa -k sshd_cfg
+-a always,exit -F arch=b64 -S adjtimex,settimeofday,clock_settime -k time_change
+-w /etc/localtime -p wa -k time_change

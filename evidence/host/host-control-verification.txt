@@ -1,0 +1,55 @@
+Author: Tariq Hussain
+Thu Dec 17 10:23:51 UTC 2026
+--- SSH effective settings ---
+logingracetime 60
+maxauthtries 4
+clientaliveinterval 300
+clientalivecountmax 3
+permitrootlogin no
+pubkeyauthentication yes
+passwordauthentication no
+x11forwarding no
+permitemptypasswords no
+--- Password policy ---
+minlen = 14
+minclass = 3
+PASS_MAX_DAYS   365
+PASS_MIN_DAYS   1
+--- Kernel network settings ---
+net.ipv4.ip_forward = 1
+net.ipv4.conf.all.accept_redirects = 0
+net.ipv4.conf.default.accept_redirects = 0
+net.ipv4.conf.all.send_redirects = 0
+net.ipv4.conf.all.log_martians = 1
+net.ipv4.icmp_ignore_bogus_error_responses = 1
+net.ipv4.tcp_syncookies = 1
+kernel.dmesg_restrict = 1
+--- Automatic updates ---
+enabled
+APT::Periodic::Update-Package-Lists "1";
+APT::Periodic::Unattended-Upgrade "1";
+--- Audit rules ---
+-w /etc/passwd -p wa -k identity
+-w /etc/shadow -p wa -k identity
+-w /etc/group -p wa -k identity
+-w /etc/gshadow -p wa -k identity
+-w /etc/sudoers -p wa -k privileged
+-w /etc/sudoers.d -p wa -k privileged
+-w /etc/ssh/sshd_config -p wa -k sshd_cfg
+-w /etc/ssh/sshd_config.d -p wa -k sshd_cfg
+-a always,exit -F arch=b64 -S adjtimex,settimeofday,clock_settime -F key=time_change
+-w /etc/localtime -p wa -k time_change
+--- Audit status ---
+enabled 1
+failure 1
+pid 19601
+rate_limit 0
+backlog_limit 8192
+lost 0
+backlog 0
+backlog_wait_time 60000
+backlog_wait_time_actual 0
+loginuid_immutable 0 unlocked
+--- Audit event verification ---
+Genuine identity event: captured
+Temporary account: removed
